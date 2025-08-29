@@ -1,0 +1,100 @@
+
+.btn-primary {
+    background: #111B47;
+    min-width: 150px;
+    height: 36px;
+    border: none;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 25px;
+    border-radius: 2px;
+}
+
+.btn-primary:hover {
+    background: rgb(1, 2, 59);
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding-top: 50px;
+    padding-bottom: 200px;
+}
+
+.bg-none {
+    background: none;
+    border: #091133 solid 2px;
+    color: #091133;
+}
+
+.bg-none:hover {
+    background: #091133;
+    border: #091133 solid 2px;
+}
+
+.primary-bg {
+    background: url('../images/designer_1.svg');
+    background-repeat: no-repeat;
+    background-position: right;
+}
+
+h2,
+h3 {
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    color: #091133;
+    margin-bottom: 30px;
+
+}
+
+p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+
+
+}
+
+h3 {
+    margin: 15px 0px;
+    font-size: 16px;
+    line-height: 26px;
+}
+
+.text-card {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    color:#5D6970;
+
+}
+.img2, .img3, .img4{
+    max-width: 100%;
+    position: relative;
+}
+
+@media screen and (width > 455px){
+    .img1{
+        top:-100px
+    }
+    .img2{
+        top:-50px;
+    }
+
+}
+.Purchase-Now{
+    max-width: 210px;
+}
+
+@media screen and (width < 455px){
+.buttons{
+    flex-direction: column;
+}
+}
